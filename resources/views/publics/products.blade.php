@@ -9,7 +9,7 @@
                 <div class="categories">
                     <h2>{{__('public_pages.categories')}}</h2>
                     @php 
-                    function loop_tree($treeArr, $is_recursion = false, $selectedCategory)
+                    function loop_tree($treeArr, $is_recursion, $selectedCategory)
                     { 
                     @endphp
                     <ul class="{{$is_recursion === true ? 'children' : 'parent' }}">

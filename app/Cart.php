@@ -53,7 +53,7 @@ class Cart
     public function clearCart()
     {
         unset($_SESSION['laraCart']);
-        setcookie('laraCart', null, -1, '/');
+        setcookie('laraCart', '', -1, '/');
     }
 
     private function getCartProductsIds()

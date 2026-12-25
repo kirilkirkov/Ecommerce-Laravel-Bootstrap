@@ -16,6 +16,7 @@ class PublishModel extends Model
     private $post = [];
     private $nameOfProduct;
     private $setId;
+    private $id;
 
     public function __construct()
     {

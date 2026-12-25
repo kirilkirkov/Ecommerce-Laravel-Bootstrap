@@ -2,3 +2,4 @@
 storage/*
 vendor/*
 public/storage
+.phpunit.result.cache

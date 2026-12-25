@@ -5,6 +5,7 @@ namespace App\Http\Controllers\Publics;
 use Illuminate\Http\Request;
 use App\Http\Controllers\Controller;
 use App\Models\Publics\ProductsModel;
+use Illuminate\Support\Str;
 use Lang;
 
 class ProductsController extends Controller
@@ -17,6 +18,9 @@ class ProductsController extends Controller
         $categores = $productsModel->getCategories();
         if ($request->category != null) {
             $categoryName = $productsModel->getCategoryName($request->category);
+            if (empty($categoryName)) {
+                abort(404);
+            }
         }
 
         function buildTree(array $elements, $parentId = 0)
@@ -41,7 +45,7 @@ class ProductsController extends Controller
             'categories' => $tree,
             'selectedCategory' => $request->category,
             'head_title' => $request->category == null ? Lang::get('seo.title_products') : $categoryName[0],
-            'head_description' => $request->category == null ? Lang::get('soe.descr_products') : Lang::get('seo.descr_products_category') . $categoryName[0],
+            'head_description' => $request->category == null ? Lang::get('seo.descr_products') : Lang::get('seo.descr_products_category') . $categoryName[0],
         ]);
     }
 
@@ -73,8 +77,8 @@ class ProductsController extends Controller
         return view('publics.preview', [
             'product' => $product,
             'cartProducts' => $this->products,
-            'head_title' => mb_strlen($product->name) > 70 ? str_limit($product->name, 70) : $product->name,
-            'head_description' => mb_strlen($product->description) > 160 ? str_limit($product->description, 160) : $product->description,
+            'head_title' => mb_strlen($product->name) > 70 ? Str::limit($product->name, 70) : $product->name,
+            'head_description' => mb_strlen($product->description) > 160 ? Str::limit($product->description, 160) : $product->description,
             'gallery' => $gallery
         ]);
     }

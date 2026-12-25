@@ -4,7 +4,7 @@
 ## Bootsrap Responsive Online Shop with beautiful metro style administration!
 
 Current versions
-* Laravel Framework 7.30.6 (https://laravel.com/)
+* Laravel Framework 13 (https://laravel.com/)
 * Bootstrap v3.3.7 (http://getbootstrap.com)
 
 ## Donate
@@ -38,19 +38,27 @@ Create, Send, Manage and Download as PDF or CSV Invoices in Multiple Templates<b
 4. Products with tree structure categories and tags
 
 ### Server Requirements
-PHP ^8.0
+PHP 8.3 - 8.6
 
-## Installation in 5 easy steps
+## Installation in 6 easy steps
 1. composer install
-2. Copy env.example to .env and change your - DB Credentials and APP_URL.
-3. php artisan migrate
-4. php artisan db:seed
-5. php artisan storage:link
+2. Copy env.example to .env and change your - DB Credentials, APP_URL and MAIL settings.
+3. php artisan key:generate
+4. php artisan migrate
+5. php artisan db:seed
+6. php artisan storage:link
+
+## Upgrading a shop from the Laravel 7 version
+1. Make a backup of the database, .env and storage/app/public
+2. Get the new files and run composer install (PHP 8.3 or newer)
+3. php artisan key:generate - env.example used to come with a ready APP_KEY that is the same for everyone, so create your own. You will have to log in again.
+4. php artisan migrate --path=database/migrations/2026_12_25_000000_widen_order_columns.php - the only change in the database, needed for orders with 5 or more different products and for longer city names
+5. php artisan optimize:clear
 
 ## Login to administration
 http://yourdomain.com/admin
-* Email: admin@github.com
-* Pass: admin
+* Email: admin@example.com, or ADMIN_EMAIL from your .env
+* Pass: shown in the console after php artisan db:seed, or ADMIN_PASSWORD from your .env
 
 ## Screenshots Of Admin Panel
 ![Laravel Administration Ecommerce](https://raw.githubusercontent.com/kirilkirkov/Shopping-Cart-Solution-Laravel/master/github/fullsize_admin.jpg "Laravel Administration Ecommerce")

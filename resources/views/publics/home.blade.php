@@ -43,7 +43,7 @@
 
     <div class="container">
 
-        @if(is_array($carousel) && count($carousel))
+        @if(count($promoProducts))
             <div class="row promo">
                 <div class="col-xs-12 section-title">
                     <h2>{{__('public_pages.promo_products')}}</h2>
@@ -108,7 +108,7 @@
             </div>
             @endforeach
 
-            @if(!count($carousel))
+            @if(!count($mostSelledProducts))
                 {{__('public_pages.no_products')}}
             @endif
         </div>

@@ -16,7 +16,7 @@ class CheckoutController extends Controller
         return view('publics.checkout', [
             'cartProducts' => $this->products,
             'head_title' => Lang::get('seo.title_checkout'),
-            'head_description' => Lang::get('soe.descr_checkout')
+            'head_description' => Lang::get('seo.descr_checkout')
         ]);
     }
 

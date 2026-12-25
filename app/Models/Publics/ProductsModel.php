@@ -12,7 +12,7 @@ class ProductsModel extends Model
     {
         $realCategoryId = null;
         if (isset($request->category)) {
-            $realCategoryId = DB::table('categories')->where('url', $request->category)->pluck('id');
+            $realCategoryId = DB::table('categories')->where('url', $request->category)->value('id');
         }
         $search = $request->input('find');
         $order = $this->orderValidate($request);
