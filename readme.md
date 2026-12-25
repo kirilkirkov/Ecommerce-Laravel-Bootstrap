@@ -12,7 +12,24 @@ If this project help you reduce time to develop, you can give me a cup of coffee
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donateCC_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=YX2JXRBLWRXPA)
 
 ## See also
-<p><a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/" title="Invoct - Electronic invoicing and warehouse management plugin which allows you to issue, send and download invoices as pdf file">Invoct - WordPress PDF Invoices Plugin</a> - Create, Send, Manage and Download as PDF or CSV Invoices in Multiple Templates</p>
+<table>
+<tbody>
+<tr>
+<td width="96" align="center"><a href="https://github.com/dbdron-app/dbdron"><img src="https://raw.githubusercontent.com/dbdron-app/dbdron/main/assets/icon.png" width="72" alt="DBDron app icon"></a></td>
+<td><a href="https://github.com/dbdron-app/dbdron"><b>DBDron: free database client for Mac</b></a><br>
+Open your shop's MySQL database in a fast, native app. Browse tables, edit rows and write SQL with autocomplete. Works with PostgreSQL, SQLite, Redis, MongoDB and more, too.<br>
+<a href="https://github.com/dbdron-app/dbdron#install-dbdron-on-your-mac"><b>Download for macOS</b></a></td>
+</tr>
+</tbody>
+<tbody>
+<tr>
+<td width="96" align="center"><a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/"><img src="https://ps.w.org/kirilkirkov-pdf-invoice-manager/assets/icon-256x256.png" width="58" alt="Invoct plugin icon"></a></td>
+<td><a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/" title="Invoct - Electronic invoicing and warehouse management plugin which allows you to issue, send and download invoices as pdf file"><b>Invoct - WordPress PDF Invoices Plugin</b></a><br>
+Create, Send, Manage and Download as PDF or CSV Invoices in Multiple Templates<br>
+<a href="https://wordpress.org/plugins/kirilkirkov-pdf-invoice-manager/"><b>Download from WordPress.org</b></a></td>
+</tr>
+</tbody>
+</table>
 
 ## We support following features
 1. Bootstrap responsive
